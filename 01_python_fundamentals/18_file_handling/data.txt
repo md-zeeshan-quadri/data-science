@@ -1,0 +1,6 @@
+My name is Md Zeeshan.
+I am learning Python.
+I am studing Data Science.
+My goal is to become a Data Scientist.
+I practice python everyday.
+I am passionate about my goal.
