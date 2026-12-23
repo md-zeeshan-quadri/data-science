@@ -1,0 +1,1 @@
+-- 1. Find all facilities that have atleast one bookings.
